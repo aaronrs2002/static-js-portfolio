@@ -1,6 +1,7 @@
 const localVars = [
     {
         blogUrls: [
+            "/2026/12/javascript-open-source-ticket-driven.html",
             "/2026/11/javascript-budget-analyzer-auto.html",
             "/2026/10/javascript-event-seating-system-5000.html",
             "/2026/09/javascript-event-and-profile-modules.html",
