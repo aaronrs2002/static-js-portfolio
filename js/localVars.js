@@ -119,7 +119,6 @@ const localVars = [
                 "gitHub": "https://github.com/aaronrs2002",
                 "created": "2024"
             },
-
             {
                 "name": "Workflow Management",
                 "software": "Bootstrap/CSS, JavaScript, app database is browser localStorage & file system",
@@ -129,8 +128,6 @@ const localVars = [
                 "gitHub": "https://github.com/aaronrs2002/task-master",
                 "created": "2026"
             },
-
-
             {
                 "name": "eCommerce Platform",
                 "software": "Bootstrap/CSS, JWT-Login, MySQL, Node.js, React.js",
