@@ -121,6 +121,17 @@ const localVars = [
             },
 
             {
+                "name": "Accounting Web App",
+                "software": "Bootstrap/CSS, JavaScript, app database is browser localStorage & file system",
+                "thumb": "https://i.ytimg.com/vi_webp/gcP6mBVfTgE/sddefault.webp",
+                "youTube": "gcP6mBVfTgE",
+                "details": "Task and ticket management. Event planning and management. Seating charts and seat assignments. Profile management. Employee time-clock and time tracking. Budgeting and financial management. Investment and loan - interest calculator. Work order generation and printing: <a href='https://aaronrs2002.github.io/task-master/?src=portfolio' target='_blank'>https://aaronrs2002.github.io/task-master/</a>",
+                "gitHub": "https://github.com/aaronrs2002/task-master",
+                "created": "2026"
+            },
+
+
+            {
                 "name": "eCommerce Platform",
                 "software": "Bootstrap/CSS, JWT-Login, MySQL, Node.js, React.js",
                 "thumb": "img/ecommThumb.jpg",
@@ -175,15 +186,7 @@ const localVars = [
                 "gitHub": "https://github.com/aaronrs2002/",
                 "created": "2021"
             },
-            {
-                "name": "Accounting Web App",
-                "software": "Bootstrap/CSS, JWT-Login, MySQL, Node.js, React.js",
-                "thumb": "img/balanceSheet.jpg",
-                "youTube": "tTz-xUFpU54",
-                "details": "Import Bank Files, Analyze Income and Expenses, Generate Work Orders, Track Hours on any device. Test drive the public web application: <a href='https://aaronrs2002.github.io/budget-app/?src=portfolio' target='_blank'>https://aaronrs2002.github.io/budget-app/</a>",
-                "gitHub": "https://github.com/aaronrs2002/",
-                "created": "2022"
-            },
+
             {
                 "name": "Content Management System",
                 "software": "Bootstrap/CSS, JWT-Login, MySQL, Node.js, React.js",
