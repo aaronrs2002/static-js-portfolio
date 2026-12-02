@@ -121,7 +121,7 @@ const localVars = [
             },
 
             {
-                "name": "Ticket-Driven Workflow Management System",
+                "name": "Workflow Management",
                 "software": "Bootstrap/CSS, JavaScript, app database is browser localStorage & file system",
                 "thumb": "https://i.ytimg.com/vi_webp/gcP6mBVfTgE/sddefault.webp",
                 "youTube": "gcP6mBVfTgE",
